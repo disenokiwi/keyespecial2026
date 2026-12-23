@@ -2253,3 +2253,4 @@ body.nor .fila.ic .circ[style*="c9ccdc"] svg{color:#9a9db5}
 body.nor .naipes .tarj{position:relative}
 body.nor .naipes .tarj .ic-eje{position:absolute;top:16px;right:18px;margin:0;width:58px;height:58px}
 @media (max-width:640px){body.nor .naipes .tarj .ic-eje{width:46px;height:46px;top:14px;right:14px}}
+footer p.fotos-fuente{flex-basis:100%;border-top:1px solid rgba(255,255,255,.25);padding-top:18px;font-size:13px;line-height:1.6;opacity:.8}
