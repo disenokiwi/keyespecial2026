@@ -15,10 +15,9 @@ const abrir = juego => {
     const k = Math.max(.45, Math.min((innerWidth - 70) / D, (innerHeight - 70) / copia.offsetHeight, 1.2));
     zona.style.zoom = k;
   } else {
-    // móvil: ancho de la pantalla y se desplaza hacia abajo
-    const k = Math.max((innerWidth - 28) / copia.offsetWidth, 1);
-    zona.style.zoom = k;
-    zona.style.width = 100 / k + '%';
+    // móvil: el gráfico a tamaño completo, para leerlo desplazándose
+    copia.style.zoom = 1;
+    zona.style.cssText = 'width:max-content';
   }
   window.iniciarViaje?.(copia);   // el mapa de viajes vuelve a recorrerse en pantalla completa
 };
