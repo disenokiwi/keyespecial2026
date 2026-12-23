@@ -30,7 +30,7 @@ body.eco{--linea:#d3e9fc;--azul-claro:#e8f4fe;--azul-linea:#d3e9fc;--azul-canto:
 .hoja>main{margin-top:-3cqw}
 main{max-width:820px;margin:0 auto;padding:0 22px 80px}
 .intro h1{font-size:clamp(24px,4.6vw,40px);line-height:1.85;margin:48px 0 4px;text-align:center}
-.intro h1.bajada{color:var(--azul);margin-bottom:28px}
+.intro h1.bajada{color:var(--azul);margin-bottom:28px;font-size:clamp(22px,3.6vw,32px);line-height:1.55;text-wrap:balance}
 .indice{display:flex;justify-content:center;gap:clamp(8px,2.5vw,40px);margin:36px 0;padding:0;list-style:none}
 .indice a{display:grid;justify-items:center;gap:8px;text-decoration:none;color:var(--tinta);font-family:"Bricolage Grotesque",system-ui,sans-serif;font-size:clamp(13px,2.7vw,21px);font-weight:700;text-align:center;width:clamp(72px,17vw,160px);line-height:1.2}
 .bola{--c:var(--azul);width:var(--t,72px);height:var(--t,72px);border-radius:50%;background:var(--c);display:grid;place-items:center;flex:none;transition:transform .5s}
@@ -1971,6 +1971,23 @@ body.nor .vinetas.ley p b.v-tit{display:block;margin:0 auto 12px;font:700 clamp(
 .panel ul.burbujas.cinco li:nth-child(1){grid-column:2;grid-row:1/3;width:calc(var(--d)*.9);height:calc(var(--d)*.9);transform:translate(0,4px) rotate(-3deg);z-index:3}
 .panel ul.burbujas.cinco li:nth-child(2){grid-column:1;grid-row:1;width:calc(var(--d)*.74);height:calc(var(--d)*.74);transform:translate(18px,8px) rotate(-4deg);z-index:2}
 }
+@media (max-width:779px){.oficiales .incautaciones .presos:not(:where(html.movil .juego,html.movil .juego *)){display:none!important}}
+.ini-tj{display:block;font-family:"Bricolage Grotesque","Figtree",sans-serif;font-weight:600;font-size:1.45em;line-height:1.15;margin-bottom:.45em}
+br.br-cel{display:none}
+@media (max-width:779px){.fichas-part:not(:where(html.movil .juego,html.movil .juego *)){display:none!important}.cierre img.esfero:not(:where(html.movil .juego,html.movil .juego *)){display:none!important}.disc-cont .cierre:not(:where(html.movil .juego,html.movil .juego *)){margin-top:4px!important}br.br-cel:not(:where(html.movil .juego,html.movil .juego *)){display:inline!important}p.fmi-intro:not(:where(html.movil .juego,html.movil .juego *)){text-align:center!important}body.eco ul.li-logo li:not(:where(html.movil .juego,html.movil .juego *)){flex-direction:column!important;align-items:center!important;gap:16px!important;text-align:center!important}body.eco ul.li-logo li p:not(:where(html.movil .juego,html.movil .juego *)){flex:none!important;width:100%!important;text-align:center!important}body.eco ul.li-logo li .lg-fmi:not(:where(html.movil .juego,html.movil .juego *)){width:128px!important;height:128px!important}body.eco ul.li-logo li .lg-fmi img:not(:where(html.movil .juego,html.movil .juego *)){width:96px!important;height:96px!important}}
+@media (max-width:779px){.ini-tj:not(:where(html.movil .juego,html.movil .juego *)){font-size:1.28em}}
+.mosaico>.mt.ancho{grid-column:1 / -1;transform:none;align-self:start;padding:24px 24px}
+.mosaico.emp.emp{grid-template-columns:1fr 1.7fr!important;grid-auto-rows:auto;gap:18px}
+.mosaico.emp.emp>.mt{min-height:150px;align-items:center;padding:26px 28px;box-sizing:border-box}
+.mosaico.emp.emp>.mf{height:auto!important;min-height:150px}
+.mosaico.emp.emp>:nth-child(1){grid-area:1 / 2}
+.mosaico.emp.emp>:nth-child(2){grid-area:1 / 1}
+.mosaico.emp.emp>:nth-child(3){grid-area:2 / 1}
+.mosaico.emp.emp>:nth-child(4){grid-area:2 / 2}
+.mosaico.emp.emp>:nth-child(5){grid-area:3 / 2}
+.mosaico.emp.emp>:nth-child(6){grid-area:3 / 1}
+.mosaico.emp.emp>.mt.ancho{grid-area:4 / 1 / auto / -1;min-height:0}
+@media (max-width:599px){.mosaico.emp.emp:not(:where(html.movil .juego,html.movil .juego *)){grid-template-columns:1fr!important}.mosaico.emp.emp>*:not(:where(html.movil .juego,html.movil .juego *)){grid-area:auto!important}.mosaico.emp.emp>.mt:not(:where(html.movil .juego,html.movil .juego *)){min-height:0;padding:24px 20px}.mosaico.emp.emp>.mf:not(:where(html.movil .juego,html.movil .juego *)){height:56vw!important}}
 /* ===== celular: gráficos como en computadora, fondos de camino y dominós ===== */
 html.movil .juego{max-width:none!important;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 html.movil .juego .mapa-wrap svg{min-width:0!important}
@@ -1981,3 +1998,13 @@ html.movil .dm-a{left:-3.5vw!important;top:-20vw!important}
 html.movil .dm-b{left:7vw!important;top:-8vw!important}
 html.movil .dm-c{left:85vw!important;top:-9vw!important}
 html.movil dialog.completa .juego{zoom:1!important;margin:0!important}
+html.movil .oficiales .incautaciones .presos{display:none!important}
+html.movil .fichas-part{display:none!important}
+html.movil .cierre img.esfero{display:none!important}
+html.movil .disc-cont .cierre{margin-top:4px!important}
+html.movil br.br-cel{display:inline!important}
+html.movil p.fmi-intro{text-align:center!important}
+html.movil body.eco ul.li-logo li{flex-direction:column!important;align-items:center!important;gap:16px!important;text-align:center!important}
+html.movil body.eco ul.li-logo li p{flex:none!important;width:100%!important;text-align:center!important}
+html.movil body.eco ul.li-logo li .lg-fmi{width:128px!important;height:128px!important}
+html.movil body.eco ul.li-logo li .lg-fmi img{width:96px!important;height:96px!important}
