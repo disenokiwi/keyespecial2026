@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="Capa_1" x="0px" y="0px" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512;" xml:space="preserve" width="512" height="512">
+<g>
+	<path style="fill:none;stroke:#252e99;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" d="&#10;&#9;&#9;M346,102.5c0,49.706-40.294,90-90,90"/>
+	<path style="fill:none;stroke:#252e99;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" d="&#10;&#9;&#9;M136,192.5H61c-8.284,0-15-6.716-15-15s6.716-15,15-15h15v-80"/>
+	<path style="fill:none;stroke:#252e99;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" d="&#10;&#9;&#9;M106,82.5v-30H61c-16.569,0-30,13.431-30,30H106z"/>
+	<path style="fill:none;stroke:#252e99;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" d="&#10;&#9;&#9;M162.467,67.5C155.34,75.462,151,85.972,151,97.5c0,24.853,20.147,45,45,45s45-20.147,45-45c0-11.527-4.339-22.038-11.467-30"/>
+	<path style="fill:none;stroke:#252e99;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" d="&#10;&#9;&#9;M181,17.187c-21.684,6.456-37.5,26.532-37.5,50.313h105c0-23.781-15.816-43.858-37.5-50.313"/>
+	<path style="fill:none;stroke:#252e99;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" d="&#10;&#9;&#9;M211,67.5v-45c0-8.284-6.716-15-15-15s-15,6.716-15,15v45"/>
+	
+		<polyline style="fill:none;stroke:#252e99;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" points="&#10;&#9;&#9;166,382.5 166,489.5 121,504.5 &#9;"/>
+	
+		<polyline style="fill:none;stroke:#252e99;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" points="&#10;&#9;&#9;136,499.5 136,439.5 166,439.5 &#9;"/>
+	
+		<polyline style="fill:none;stroke:#252e99;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" points="&#10;&#9;&#9;226,382.5 226,489.5 271,504.5 &#9;"/>
+	
+		<polyline style="fill:none;stroke:#252e99;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" points="&#10;&#9;&#9;256,499.5 256,439.5 226,439.5 &#9;"/>
+	
+		<line style="fill:none;stroke:#252e99;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" x1="211" y1="307.5" x2="211" y2="277.5"/>
+	<path style="fill:none;stroke:#252e99;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" d="&#10;&#9;&#9;M236,172.5h-80c-11.046,0-20,8.954-20,20v30c0,10.685,6.036,20.007,15,25v120c0,8.284,6.716,15,15,15s15-6.716,15-15v-17.571&#10;&#9;&#9;c4.693,1.659,9.739,2.571,15,2.571s10.307-0.912,15-2.571V367.5c0,8.284,6.716,15,15,15s15-6.716,15-15v-120&#10;&#9;&#9;c8.964-4.993,15-14.315,15-25v-30C256,181.454,247.045,172.5,236,172.5z"/>
+	<path style="fill:none;stroke:#252e99;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" d="&#10;&#9;&#9;M241,337.5c0,0,6.716,0,15,0c8.284,0,15-6.716,15-15v-45H121v45c0,8.284,6.716,15,15,15c8.284,0,15,0,15,0"/>
+	
+		<line style="fill:none;stroke:#252e99;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" x1="151" y1="307.5" x2="241" y2="307.5"/>
+	
+		<polygon style="fill:none;stroke:#252e99;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" points="&#10;&#9;&#9;391,292.5 301,382.5 301,504.5 481,504.5 481,382.5 &#9;"/>
+	
+		<line style="fill:none;stroke:#252e99;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" x1="301" y1="382.5" x2="481" y2="382.5"/>
+	
+		<line style="fill:none;stroke:#252e99;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" x1="421" y1="443.5" x2="481" y2="443.5"/>
+	
+		<line style="fill:none;stroke:#252e99;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" x1="301" y1="443.5" x2="361" y2="443.5"/>
+	
+		<line style="fill:none;stroke:#252e99;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" x1="361" y1="504.5" x2="361" y2="382.5"/>
+	
+		<line style="fill:none;stroke:#252e99;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" x1="421" y1="382.5" x2="421" y2="504.5"/>
+	
+		<line style="fill:none;stroke:#252e99;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" x1="391" y1="292.5" x2="391" y2="382.5"/>
+</g>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</svg>
