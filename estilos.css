@@ -2005,6 +2005,8 @@ body .dato.tomar.tomar{margin-top:44px!important}
 .vistazo .cn-in>*{display:none!important}
 .vistazo .cn-in{height:0!important}
 .vistazo .cruci-n{margin:0!important}
+.discurso .cruci>*{display:none!important}
+.discurso .cruci{height:0!important}
 /* ===== celular: gráficos como en computadora, fondos de camino y dominós ===== */
 html.movil .juego{max-width:none!important;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 html.movil .juego .mapa-wrap svg{min-width:0!important}
