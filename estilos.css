@@ -2002,6 +2002,9 @@ body.pol .t02 .deco-t02 .c1.c1{left:6cqw!important}
 @media (max-width:779px){.cn-in .foto-c:has(img[src="cruci-2.jpg"]):not(:where(html.movil .juego,html.movil .juego *)){display:none!important}}
 body .dato.tomar.tomar::before{display:none!important}
 body .dato.tomar.tomar{margin-top:44px!important}
+.vistazo .cn-in>*{display:none!important}
+.vistazo .cn-in{height:0!important}
+.vistazo .cruci-n{margin:0!important}
 /* ===== celular: gráficos como en computadora, fondos de camino y dominós ===== */
 html.movil .juego{max-width:none!important;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 html.movil .juego .mapa-wrap svg{min-width:0!important}
