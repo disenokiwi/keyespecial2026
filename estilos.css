@@ -2007,6 +2007,11 @@ body .dato.tomar.tomar{margin-top:44px!important}
 .vistazo .cruci-n{margin:0!important}
 .discurso .cruci>*{display:none!important}
 .discurso .cruci{height:0!important}
+.tres-logos .tl .lg{display:flex!important;justify-content:center;align-items:center;flex:none;height:64px!important}
+.tres-logos .tl .lg img{width:auto!important;height:auto!important;max-height:58px!important;max-width:min(82%,220px)!important}
+@media (max-width:779px){.tres-logos .tl .lg:not(:where(html.movil .juego,html.movil .juego *)){height:52px!important}.tres-logos .tl .lg img:not(:where(html.movil .juego,html.movil .juego *)){max-height:46px!important;max-width:min(70%,190px)!important}}
+@media (min-width:780px){html:not(.movil) .tres-logos .tl .lg img[src$="caf.png"]{max-height:64px!important;max-width:min(96%,190px)!important}}
+html:not(.movil) .tres-logos .tl .lg img[src$="caf.png"]:where(html.movil .juego,html.movil .juego *){max-height:64px!important;max-width:min(96%,190px)!important}
 /* ===== celular: gráficos como en computadora, fondos de camino y dominós ===== */
 html.movil .juego{max-width:none!important;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 html.movil .juego .mapa-wrap svg{min-width:0!important}
